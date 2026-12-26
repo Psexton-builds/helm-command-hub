@@ -4,7 +4,11 @@
 > Local-first workspace tracker covering **Helm v0.4.0**, **Helm v0.3 Launch-Ready Polish**, **Helm v0.2 Core Upgrades**, and the **Multi-Agent AI Workflow Notebook**.
 
 ---
-
+## v0.4.0 Public Release (2026-12-25)
+- Repository Psexton-builds/helm-command-hub published as Public on GitHub with single squashed commit 46de603 (chore: initial public release).
+- Added https://helm-command-hub.vercel.app to the GitHub repository About panel.
+- Deployed to Vercel Hobby (team wulf6, project helm-command-hub) using Vite preset, build command npm run build, output directory dist, and blank environment variables.
+- Pending optional item: enable 2FA on the Vercel account.
 ## 1. Helm v0.4.0 — Free-Tier First AI Router & Cloud-Ready Proxy (2026-12-23)
 
 - **Version bump:** `0.3.0` → **`0.4.0`** (`package.json`, sidebar badge `v0.4.0 local+cloud`). `Helm-v0.3-ReadyToLaunch.zip` preserved untouched as offline backup.
