@@ -1,0 +1,6 @@
+{
+  "name": "Helm — AI Agent Command Hub",
+  "description": "Coordinate Gemini, Claude, and custom AI bots across shared projects with Gemini-powered delegation, task tracking, and ready-to-run handoff briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

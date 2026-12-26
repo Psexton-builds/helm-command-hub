@@ -1,0 +1,25 @@
+{
+  "name": "Helm — AI Agent Command Hub",
+  "short_name": "Helm",
+  "description": "Local-first multi-agent command hub for coordinating Gemini Plus, Free Claude, Free ChatGPT, and Antigravity IDE.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0b5d5d",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-helm: #0b5d5d;
+  --color-helm-hover: #094a4a;
+  --color-helm-soft: #edf6f6;
+  --color-helm-border: #b8d8d8;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #0b5d5d;
+  }
+}
+
+.btn-helm {
+  background-color: #0b5d5d;
+  color: #ffffff;
+}
+
+.btn-helm:hover:not(:disabled) {
+  background-color: #094a4a;
+}
+
+.focus-helm:focus {
+  border-color: #0b5d5d;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(11, 93, 93, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
