@@ -2,7 +2,8 @@
 
 Helm Command Hub is a local-first Progressive Web App (PWA) for coordinating multi-agent AI workflows, reusable specialist roles, and structured task handoffs. It pairs a zero-backend browser workspace (`localStorage`) with an optional, server-side **free-tier-first AI router** built around fail-closed security controls and explicit paid-usage approval.
 
-> **Status:** `v0.4.0` complete (offline-tested and locally verified). Repository remains private while `v0.5` UX simplification is in progress.
+
+> *Status:* v0.4.0 public release live at https://helm-command-hub.vercel.app (Hobby tier, local-first workspace verified).
 
 ## Key Features
 
